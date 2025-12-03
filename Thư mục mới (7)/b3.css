@@ -1,0 +1,23 @@
+.container {
+    width: 90%;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #444;
+    background-color: #b5b0b0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.item {
+    background: #2ecc71;
+    padding: 25px 0;
+    text-align: center;
+    color: white;
+    font-size: 18px;
+    border-radius: 6px;
+}
+
+.item-big {
+    grid-column: span 2;
+}

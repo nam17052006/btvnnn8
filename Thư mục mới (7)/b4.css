@@ -1,0 +1,35 @@
+.container {
+    width: 90%;
+    margin: 20px auto; 
+    font-family: Arial, sans-serif;
+}
+.header {
+    background: #3498db;
+    padding: 12px;
+    color: white;
+    margin-bottom: 10px;
+}
+.main {
+    display: flex;            
+    gap: 10px;                
+    margin-bottom: 10px;
+}
+.sidebar {
+    background: #2ecc71; 
+    width: 30%; 
+    height: 300px;
+    padding: 10px;
+    color: white;
+}
+.content {
+    background: #e74c3c;
+    width: 70%; 
+    height: 300px;
+    padding: 10px;
+    color: white;
+}
+.footer {
+    background: #8e44ad; 
+    padding: 12px;
+    color: white;
+}
